@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+}
+
+.chatroom-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.chatroom-header {
+  background-color: gray;
+  color: white;
+  font-size: 2rem;
+}
+
+.chatroom-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+
+.chatroom-chat.mychat {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.chatroom-chat.mychat p {
+  background-color: green;
+  padding: 16px;
+  border-radius: 20px;
+  color: white;
+}
+
+.bubble:hover .mychat p {
+  background-color: grey;
+}
+
+.chatroom-chat.hischat{
+  display: flex;
+  justify-content: flex-start;
+}
+
+.chatroom-chat.hischat p {
+  background-color: rgb(69, 69, 69);
+  padding: 16px;
+  border-radius: 20px;
+  color: white;
+}
+
+.bubble {
+  position: relative;
+}
+
+.delete-btn {
+  position: absolute;
+  border-radius: 180px;
+  border: 0;
+  top: 10px;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.bubble:hover .delete-btn {
+  opacity: 1;
+}
+
